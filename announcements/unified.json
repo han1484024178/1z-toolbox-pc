@@ -1,0 +1,75 @@
+{
+  "schema": 2,
+  "updatedAt": "2026-12-30T15:28:37Z",
+  "announcements": [
+    {
+      "id": "notice-20261230-152742",
+      "publishedAt": "2026-12-30T15:27:00Z",
+      "date": "2026-12-30 23:27",
+      "title": "123测试测试1111",
+      "content": "1321312321321",
+      "important": false,
+      "badge": "",
+      "targets": [
+        "pc"
+      ],
+      "action": "",
+      "link": "",
+      "linkText": "",
+      "discoveredVersionCode": 0,
+      "images": [
+        {
+          "id": "img-5aaeba2d428531be",
+          "asset": "announcement-5aaeba2d428531be.gif",
+          "animationAsset": "announcement-anim-5aaeba2d428531be.png",
+          "originalName": "1f8e26b19e5cbc4e0f7f64175cc3d4fb.jpg",
+          "mime": "image/gif",
+          "alt": "",
+          "sha256": "5aaeba2d428531beefd5cae060594a31128674d81a86b1d7aac6a8f9fd8fb8f2",
+          "width": 600,
+          "height": 203,
+          "size": 283095,
+          "transparent": true,
+          "frameCount": 28,
+          "sheetColumns": 1,
+          "frameDurations": [
+            70,
+            30,
+            70,
+            30,
+            70,
+            30,
+            70,
+            30,
+            70,
+            30,
+            70,
+            30,
+            30,
+            30,
+            30,
+            30,
+            30,
+            70,
+            30,
+            70,
+            30,
+            70,
+            30,
+            70,
+            30,
+            70,
+            30,
+            100
+          ],
+          "loopCount": 0,
+          "displayAlign": "center",
+          "displayScale": 1,
+          "displayOffsetX": 0.006583184,
+          "displayOffsetY": 0.359967232,
+          "displayRotation": 0
+        }
+      ]
+    }
+  ]
+}
