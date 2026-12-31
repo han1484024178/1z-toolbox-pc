@@ -1,6 +1,6 @@
 {
   "schema": 2,
-  "updatedAt": "2026-12-31T16:40:12Z",
+  "updatedAt": "2026-12-31T16:43:00Z",
   "announcements": [
     {
       "id": "notice-20261231-160744",
@@ -127,9 +127,9 @@
           ],
           "loopCount": 0,
           "displayAlign": "center",
-          "displayScale": 1.3970747,
-          "displayOffsetX": -0.07244825,
-          "displayOffsetY": 0.1482784,
+          "displayScale": 0.9609113,
+          "displayOffsetX": -0.09599631,
+          "displayOffsetY": 0.138850152,
           "displayRotation": 0
         }
       ]
